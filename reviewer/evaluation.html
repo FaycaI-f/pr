@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluation</title>
+  <link rel="stylesheet" href="css/all.min.css" />
+  <link rel="stylesheet" href="css/framework.css" />
+  <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/reviewer.css">
+ <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&display=swap" rel="stylesheet" />
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="page d-flex">
+
+    <!-- ================= Sidebar ================= -->
+  <div class="sidebar bg-white p-20">
+    <h3 class="txt-c mt-0 p-relative">Reviewer</h3>
+    <ul>
+      <li>
+        <a href="index.html" class=" d-flex align-center fs-14 c-black rad-6 p-10">
+          <i class="fa-regular fa-user"></i>
+          <span>Profile</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="proposals.html" class="active d-flex align-center fs-14 c-black rad-6 p-10">
+          <i class="fa-solid fa-file-lines"></i>
+          <span>Assigned Proposals</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="reports.html" class="d-flex align-center fs-14 c-black rad-6 p-10">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Evaluation Reports</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#" id="logoutBtn" class="d-flex align-center fs-14 c-red rad-6 p-10">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <!-- =============== End Sidebar =============== -->
+
+
+    <!-- Content -->
+    <div class="content w-full">
+
+      <!-- Head -->
+      <div class="head bg-white p-15 between-flex">
+        <div class="search p-relative">
+          <input class="p-10" type="search" placeholder="Search" />
+        </div>
+        <div class="icons d-flex align-center">
+          <img src="img/avatar.png" alt="" />
+        </div>
+      </div>
+
+      <h1 class="p-relative">Proposal Evaluation</h1>
+
+      <div class="wrapper d-grid gap-20">
+
+        <!-- Proposal Details -->
+        <div class="bg-white rad-10 p-20">
+          <h2 class="mt-0 mb-10">Proposal Information</h2>
+          <p class="c-grey fs-15 mb-20">Read-only proposal details</p>
+
+          <div class="mb-10">
+            <strong>Title:</strong>
+            <p class="c-grey">Smart Traffic Management System</p>
+          </div>
+
+          <div class="mb-10">
+            <strong>Description:</strong>
+            <p class="c-grey">
+              This proposal aims to optimize urban traffic using AI and IoT technologies...
+            </p>
+          </div>
+
+          <div class="mb-10">
+            <strong>Assigned By:</strong>
+            <span class="c-grey">Admin</span>
+          </div>
+
+          <div>
+            <strong>Submission Date:</strong>
+            <span class="c-grey">2025-01-10</span>
+          </div>
+        </div>
+
+        <!-- Evaluation Form -->
+        <div class="bg-white rad-10 p-20">
+          <h2 class="mt-0 mb-10">Evaluation</h2>
+          <p class="c-grey fs-15 mb-20">Rate the proposal based on criteria</p>
+
+          <form>
+
+            <div class="mb-15">
+              <label class="fw-bold">Originality</label>
+              <select class="d-block w-full p-10 bg-eee b-none rad-6 mt-5">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+              </select>
+            </div>
+
+            <div class="mb-15">
+              <label class="fw-bold">Feasibility</label>
+              <select class="d-block w-full p-10 bg-eee b-none rad-6 mt-5">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+              </select>
+            </div>
+
+            <div class="mb-15">
+              <label class="fw-bold">Clarity</label>
+              <select class="d-block w-full p-10 bg-eee b-none rad-6 mt-5">
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+              </select>
+            </div>
+
+            <div class="mb-15">
+              <label class="fw-bold">Comments</label>
+              <textarea class="d-block w-full p-10 bg-eee b-none rad-6 mt-5"
+                placeholder="Write your evaluation comments..."></textarea>
+            </div>
+
+            <input
+              type="submit"
+              value="Submit Evaluation"
+              class="bg-blue c-white btn-shape b-none fs-14"
+            />
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <script src="js/evalution.js"></script>
+</body>
+</html>

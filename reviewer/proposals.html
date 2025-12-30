@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Reviewer | Proposals</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/framework.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/reviewer.css"> 
+   <link rel="stylesheet" href="css/reviewer.css">
+ <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;500&display=swap" rel="stylesheet" />
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="page d-flex">
+
+   <!-- ================= Sidebar ================= -->
+  <div class="sidebar bg-white p-20">
+    <h3 class="txt-c mt-0 p-relative">Reviewer</h3>
+    <ul>
+      <li>
+        <a href="index.html" class="d-flex align-center fs-14 c-black rad-6 p-10">
+          <i class="fa-regular fa-user"></i>
+          <span>Profile</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="proposals.html" class=" active d-flex align-center fs-14 c-black rad-6 p-10">
+          <i class="fa-solid fa-file-lines"></i>
+          <span>Assigned Proposals</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="reports.html" class="d-flex align-center fs-14 c-black rad-6 p-10">
+          <i class="fa-solid fa-chart-line"></i>
+          <span>Evaluation Reports</span>
+        </a>
+      </li>
+
+      <li>
+        <a href="#" id="logoutBtn" class="d-flex align-center fs-14 c-red rad-6 p-10">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span>Logout</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+  <!-- =============== End Sidebar =============== -->
+
+
+  <!-- ============ Content ============ -->
+  <div class="content w-full">
+
+    <!-- Header -->
+    <div class="head bg-white p-15 between-flex">
+      <h2 class="m-0">Assigned Proposals</h2>
+      <div class="icons d-flex align-center">
+        <img src="img/avatar.png" alt="Reviewer">
+      </div>
+    </div>
+
+    <!-- Proposals List -->
+    <div class="wrapper d-grid gap-20 p-20" id="proposalsList">
+
+      <!-- Proposal Card (dynamic from backend) -->
+      <div class="bg-white rad-10 p-20">
+        <h3 class="mt-0">Proposal Title</h3>
+        <p class="c-grey">
+          Proposal description will be loaded from the database.
+        </p>
+
+        <div class="between-flex mt-15">
+          <span class="btn-shape bg-orange c-white fs-13">
+            Assigned
+          </span>
+         <a href="evaluation.html" class="btn-shape bg-blue c-white">
+          Start Evaluation
+        </a>
+        </div>
+      </div>
+
+      <!-- More proposal cards will be injected here -->
+
+    </div>
+
+    <!-- ============ Evaluation Context (Hidden by default) ============ -->
+    <div class="p-20" id="evaluationSection" style="display:none;">
+
+      <div class="bg-white rad-10 p-20">
+        <h2 class="mt-0">Evaluate Proposal</h2>
+
+        <div class="mb-15">
+          <strong>Title:</strong>
+          <span id="evalTitle">Proposal Title</span>
+        </div>
+
+        <div class="mb-15">
+          <strong>Description:</strong>
+          <p id="evalDescription" class="c-grey">
+            Full proposal content will appear here.
+          </p>
+        </div>
+
+        <!-- Evaluation Form -->
+        <div class="mb-15">
+          <label class="d-block mb-5">Score (1 - 10)</label>
+          <input type="number" min="1" max="10" class="border-ccc p-10 rad-6 w-100">
+        </div>
+
+        <div class="mb-15">
+          <label class="d-block mb-5">Comment</label>
+          <textarea class="border-ccc p-10 rad-6 w-100" rows="4"></textarea>
+        </div>
+
+        <div class="between-flex">
+          <button class="btn-shape bg-green c-white">
+            Submit Evaluation
+          </button>
+
+          <button class="btn-shape bg-red c-white">
+            Cancel
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  <!-- ============ End Content ============ -->
+
+</div>
+
+<!-- JS -->
+
+<script src="js/proposals.js"></script>
+
+
+</body>
+</html>
